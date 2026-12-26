@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="340" viewBox="0 0 1280 340" role="img" aria-label="Bunkers Cyber Defense. Votre entreprise, défendue 24/7.">
+  <title>Bunkers Cyber Defense</title>
+  <style>
+    .s { font-family: 'Space Grotesk','Inter','Segoe UI',Helvetica,Arial,sans-serif; }
+    .m { font-family: 'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace; font-size: 13px; }
+    .b { font-weight: 700; }
+    .row { animation: in 9s ease-out infinite backwards; }
+    @keyframes in { 0% { opacity: 0; transform: translateX(-8px); } 6% { opacity: 1; transform: none; } 88% { opacity: 1; } 96%,100% { opacity: 0; } }
+    .pulse { animation: pulse 1.6s ease-in-out infinite; }
+    @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: .25; } }
+    .cursor { animation: blink 1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+    .scan { animation: scan 4.5s linear infinite; }
+    @keyframes scan { 0% { transform: translateY(0); opacity: 0; } 10% { opacity: .9; } 90% { opacity: .9; } 100% { transform: translateY(212px); opacity: 0; } }
+    .sweep { animation: sweep 7s ease-in-out infinite; }
+    @keyframes sweep { 0%,100% { transform: translateX(0); } 50% { transform: translateX(440px); } }
+  </style>
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#26282c" stroke-opacity=".55" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow" cx="22%" cy="45%" r="55%">
+      <stop offset="0" stop-color="#2ebfe5" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#2ebfe5" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="scanline" x1="0" x2="1">
+      <stop offset="0" stop-color="#2ebfe5" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#2ebfe5" stop-opacity=".7"/>
+      <stop offset="1" stop-color="#2ebfe5" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0" x2="1">
+      <stop offset="0" stop-color="#2ebfe5" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#2ebfe5" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#2ebfe5" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="term"><rect x="716" y="46" width="524" height="252" rx="10"/></clipPath>
+  </defs>
+
+  <rect width="1280" height="340" rx="14" fill="#0b0b0b"/>
+  <rect width="1280" height="340" rx="14" fill="url(#grid)"/>
+  <rect width="1280" height="340" rx="14" fill="url(#glow)"/>
+  <rect x=".5" y=".5" width="1279" height="339" rx="14" fill="none" stroke="#26282c"/>
+
+  <!-- etat -->
+  <circle cx="62" cy="64" r="5" fill="#30a46c" class="pulse"/>
+  <text x="76" y="69" class="m" fill="#30a46c" letter-spacing="1.5">SURVEILLANCE ACTIVE · 24/7</text>
+
+  <!-- marque -->
+  <text x="56" y="152" class="s b" font-size="84" fill="#f4f4f5" letter-spacing="-1">BUNKERS</text>
+  <text x="60" y="196" class="s b" font-size="31" fill="#2ebfe5" letter-spacing="10.5">CYBER DEFENSE</text>
+  <rect x="60" y="214" width="560" height="2" fill="#26282c"/>
+  <rect x="60" y="214" width="120" height="2" fill="url(#beam)" class="sweep"/>
+  <text x="58" y="252" class="s" font-size="23" fill="#f4f4f5">Votre entreprise, défendue 24/7.</text>
+  <text x="60" y="284" class="m" fill="#8b8f98">Cybersécurité · Québec · PME, MSP et municipalités</text>
+
+  <!-- terminal -->
+  <g>
+    <rect x="716" y="46" width="524" height="252" rx="10" fill="#141517" stroke="#ffffff14"/>
+    <rect x="716" y="46" width="524" height="34" rx="10" fill="#1b1c1f"/>
+    <rect x="716" y="70" width="524" height="10" fill="#1b1c1f"/>
+    <circle cx="736" cy="63" r="5" fill="#e5484d"/>
+    <circle cx="754" cy="63" r="5" fill="#f5a524"/>
+    <circle cx="772" cy="63" r="5" fill="#30a46c"/>
+    <text x="978.0" y="68" class="m" fill="#8b8f98" text-anchor="middle">console · bunkers · tty1</text>
+    <text x="736" y="108" class="m" fill="#30a46c">$</text>
+    <text x="752" y="108" class="m" fill="#f4f4f5">tail -f /var/log/pare-feu.log</text>
+    
+    <g class="row" style="animation-delay:0.6s">
+      <text x="736" y="138" class="m" fill="#8b8f98">11:33:27</text>
+      <text x="816" y="138" class="m" fill="#f4f4f5">203.0.113.24</text>
+      <text x="938" y="138" class="m" fill="#2ebfe5">vpn</text>
+      <text x="990" y="138" class="m" fill="#8b8f98">ssh · force brute</text>
+      <rect x="1152" y="125" width="72" height="18" rx="3" fill="#e5484d" fill-opacity=".14" stroke="#e5484d" stroke-opacity=".6"/>
+      <text x="1188" y="138" class="m b" fill="#e5484d" text-anchor="middle">BLOQUÉ</text>
+    </g>
+    <g class="row" style="animation-delay:1.5s">
+      <text x="736" y="165" class="m" fill="#8b8f98">11:33:31</text>
+      <text x="816" y="165" class="m" fill="#f4f4f5">198.51.100.7</text>
+      <text x="938" y="165" class="m" fill="#2ebfe5">web</text>
+      <text x="990" y="165" class="m" fill="#8b8f98">http · sqli /login</text>
+      <rect x="1152" y="152" width="72" height="18" rx="3" fill="#e5484d" fill-opacity=".14" stroke="#e5484d" stroke-opacity=".6"/>
+      <text x="1188" y="165" class="m b" fill="#e5484d" text-anchor="middle">BLOQUÉ</text>
+    </g>
+    <g class="row" style="animation-delay:2.4s">
+      <text x="736" y="192" class="m" fill="#8b8f98">11:33:35</text>
+      <text x="816" y="192" class="m" fill="#f4f4f5">203.0.113.91</text>
+      <text x="938" y="192" class="m" fill="#2ebfe5">poste</text>
+      <text x="990" y="192" class="m" fill="#8b8f98">rdp · balayage 3389</text>
+      <rect x="1152" y="179" width="72" height="18" rx="3" fill="#e5484d" fill-opacity=".14" stroke="#e5484d" stroke-opacity=".6"/>
+      <text x="1188" y="192" class="m b" fill="#e5484d" text-anchor="middle">BLOQUÉ</text>
+    </g>
+    <g class="row" style="animation-delay:3.3s">
+      <text x="736" y="219" class="m" fill="#8b8f98">11:33:42</text>
+      <text x="816" y="219" class="m" fill="#f4f4f5">192.0.2.144</text>
+      <text x="938" y="219" class="m" fill="#2ebfe5">mail</text>
+      <text x="990" y="219" class="m" fill="#8b8f98">smtp · hameçonnage</text>
+      <rect x="1152" y="206" width="72" height="18" rx="3" fill="#e5484d" fill-opacity=".14" stroke="#e5484d" stroke-opacity=".6"/>
+      <text x="1188" y="219" class="m b" fill="#e5484d" text-anchor="middle">BLOQUÉ</text>
+    </g>
+    <g class="row" style="animation-delay:4.2s">
+      <text x="736" y="246" class="m" fill="#8b8f98">11:33:48</text>
+      <text x="816" y="246" class="m" fill="#f4f4f5">198.51.100.63</text>
+      <text x="938" y="246" class="m" fill="#2ebfe5">m365</text>
+      <text x="990" y="246" class="m" fill="#8b8f98">oauth · jeton volé</text>
+      <rect x="1152" y="233" width="72" height="18" rx="3" fill="#e5484d" fill-opacity=".14" stroke="#e5484d" stroke-opacity=".6"/>
+      <text x="1188" y="246" class="m b" fill="#e5484d" text-anchor="middle">BLOQUÉ</text>
+    </g>
+    <text x="736" y="284" class="m" fill="#30a46c">$</text>
+    <rect x="752" y="272" width="8" height="15" fill="#2ebfe5" class="cursor"/>
+    <g clip-path="url(#term)">
+      <rect x="716" y="80" width="524" height="2" fill="url(#scanline)" class="scan"/>
+    </g>
+  </g>
+  <text x="1240" y="324" class="m" font-size="11" fill="#8b8f98" text-anchor="end" fill-opacity=".7">démonstration · adresses de documentation RFC 5737</text>
+</svg>
